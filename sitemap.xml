@@ -20,6 +20,15 @@
   </url>
   
   <url>
+    <loc>https://blog.forvkusa.csie.org/about/</loc>
+    
+    <lastmod>2026-12-02</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.forvkusa.csie.org/categories/</loc>
     
     <lastmod>2026-12-02</lastmod>
@@ -29,7 +38,7 @@
   </url>
   
   <url>
-    <loc>https://blog.forvkusa.csie.org/about/</loc>
+    <loc>https://blog.forvkusa.csie.org/posts/UCInspire-Expedition/</loc>
     
     <lastmod>2026-12-02</lastmod>
     
@@ -126,6 +135,13 @@
     <priority>0.2</priority>
   </url>
   
+  <url>
+    <loc>https://blog.forvkusa.csie.org/tags/UCI/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
 
   
   <url>
@@ -137,6 +153,13 @@
   
   <url>
     <loc>https://blog.forvkusa.csie.org/categories/Japan/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.forvkusa.csie.org/categories/Life/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
